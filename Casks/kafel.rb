@@ -1,6 +1,6 @@
 cask "kafel" do
-  version "0.0.0" # Set by Kafel's release workflow
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.1.0" # Set by Kafel's release workflow
+  sha256 "34c827e2cdde55a054d1b9fe7b0712f997d3360f3121b63fd7cc9a772fa6a923"
 
   url "https://github.com/bartoszmagier/kafel/releases/download/v#{version}/Kafel-v#{version}.zip"
   name "Kafel"
