@@ -8,6 +8,7 @@ cask "kafel" do
   homepage "https://github.com/bartoszmagier/kafel"
 
   depends_on macos: :ventura # macOS 13
+  depends_on arch: :arm64 # Releases are built for Apple silicon only
 
   # Kafel is signed with a self-signed certificate and isn't notarized, so Gatekeeper would block the first launch
   postflight_steps do
